@@ -1,1 +1,2 @@
-# latna-saga-survival-of-a-sword-king
+# Latna Saga Survival of a Sword King
+Ryu Han-Bin, une personne normale qui vient d'être libéré de son service militaire obligatoire, est transporté dans un autre monde. Laissé à lui-même, on lui a dit de survivre et devenir plus fort dans un monde en désolation, criblé de monstres. Le problème est que la "fenêtre d'aide" qui était censée être son système de guidage pour survivre est remplie d'erreurs...
